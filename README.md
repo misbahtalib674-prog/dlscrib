@@ -1,0 +1,1 @@
+Dlscrib is a fast and easy online tool that helps users access and download Scribd documents in a few simple steps. With [Dlscrib](https://dlscrib.online/	), you can save PDFs and documents for offline reading without complicated processes. Enjoy a smooth, user-friendly experience on desktop, tablet, and mobile devices anytime.
